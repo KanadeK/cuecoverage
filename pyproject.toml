@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cuecoverage"
+version = "0.1.0"
+description = "Compare subtitle tracks by temporal coverage without reporting dialogue."
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [{name = "KanadeK"}]
+dependencies = []
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Environment :: Console",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3",
+  "Programming Language :: Python :: 3.11",
+  "Programming Language :: Python :: 3.13",
+  "Programming Language :: Python :: 3.14",
+]
+
+[project.urls]
+Repository = "https://github.com/KanadeK/cuecoverage"
+Issues = "https://github.com/KanadeK/cuecoverage/issues"
+
+[project.scripts]
+cuecoverage = "cuecoverage.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["cuecoverage*"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.coverage.run]
+source = ["cuecoverage"]
+
+[tool.coverage.report]
+show_missing = true
