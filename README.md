@@ -128,6 +128,6 @@ python tools/benchmark.py
 
 See [executed verification](docs/VERIFICATION.md), [contributing](CONTRIBUTING.md),
 [security](SECURITY.md) and [third-party notes](THIRD_PARTY.md). Version **0.1.0**,
-[MIT license](LICENSE). Uninstall with `python -m pip uninstall cuecoverage`;
+[MITNC-1.0](LICENSE). Uninstall with `python -m pip uninstall cuecoverage`;
 remove your dedicated venv, checkout, `build/`, `dist/` and saved reports if no
 longer needed. No system configuration, background task or media cache is created.
